@@ -1,0 +1,12 @@
+# Claude Code の個人用ファイル
+CLAUDE.local.md
+.claude/settings.local.json
+
+# 秘密情報
+.env
+.env.*
+
+# 依存関係・ビルド成果物
+node_modules/
+dist/
+.next/

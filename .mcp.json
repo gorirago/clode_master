@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "filesystem-sample": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "./docs"]
+    }
+  }
+}
